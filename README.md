@@ -1,17 +1,35 @@
-# precio_venta
+# Precio Venta
 
-A new Flutter project.
+Precio Venta es una aplicación Flutter en preparación para ayudar a comerciantes,
+empresas y profesionales independientes a determinar cuánto facturar en una
+operación comercial, considerando costos, condiciones cambiarias, gastos,
+comisiones, obligaciones tributarias y rentabilidad neta deseada.
 
-## Getting Started
+El repositorio todavía no implementa cálculos comerciales ni reglas tributarias.
+El alcance inicial y los temas por resolver están documentados en:
 
-This project is a starting point for a Flutter application.
+- [Definición del producto](docs/product.md)
+- [Modelo de cálculo](docs/calculation-model.md)
+- [Hoja de ruta propuesta](docs/roadmap.md)
 
-A few resources to get you started if this is your first Flutter project:
+## Requisitos
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter estable 3.50.1 (Dart incluido con Flutter).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Ejecutar localmente
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Verificaciones
+
+```bash
+dart format --output=none --set-exit-if-changed lib test
+flutter analyze
+flutter test
+```
+
+Las mismas verificaciones se ejecutan en GitHub Actions para pull requests
+dirigidos a `main` y para cambios enviados a `main`.

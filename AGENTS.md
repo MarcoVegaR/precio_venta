@@ -1,10 +1,40 @@
-# Project instructions
+# Instrucciones para agentes
 
-- Use the stable Flutter channel and the Dart SDK bundled with Flutter.
-- Android is the initial target; validate on the configured emulator when practical.
-- Use Material Design 3 and prefer official Flutter/Dart components.
-- Keep responsibilities separated; avoid business logic inside widgets.
-- Avoid unnecessary dependencies and overengineering.
-- Consult official documentation and use Dart/Flutter MCP tools when available.
-- Format Dart code, run `flutter analyze` and relevant tests after changes.
-- Verify visual changes on the emulator with Hot Reload/Restart as appropriate.
+## Principios del proyecto
+
+- Usa Flutter estable 3.50.1 y el Dart incluido con esa versión.
+- Mantén una estructura pequeña y responsabilidades claras; no agregues capas,
+  abstracciones, gestores de estado ni dependencias sin una necesidad aprobada.
+- No implementes requisitos, reglas de negocio, fórmulas económicas o tributarias
+  que no estén documentadas y acordadas.
+- No alteres identificadores técnicos ni configuración de plataformas sin una
+  razón concreta y autorización.
+- No incorpores backend, servicios externos, persistencia ni autenticación sin
+  una decisión explícita.
+
+## Motor de cálculo
+
+- El futuro motor se implementará en Dart puro, independiente de Flutter y de
+  widgets.
+- Sus reglas deberán contar con pruebas unitarias.
+- No fijes fórmulas, redondeos, representación monetaria ni tratamiento fiscal
+  por inferencia; consulta la documentación y registra las decisiones pendientes.
+
+## Código y verificaciones
+
+- Sigue el formato y convenciones idiomáticas de Dart; nombres de archivos en
+  `snake_case`, tipos en `UpperCamelCase` e identificadores en `lowerCamelCase`.
+- Mantén la lógica de negocio fuera de los widgets.
+- Antes de cerrar cambios ejecuta:
+  `dart format --output=none --set-exit-if-changed lib test`,
+  `flutter analyze` y `flutter test`.
+- Añade o actualiza pruebas para el comportamiento que modifiques.
+
+## Git y documentación
+
+- Trabaja en ramas cortas y usa Conventional Commits, por ejemplo
+  `feat: documentar modelo de cálculo` o `chore: configurar CI`.
+- Mantén `main` funcional; no integres cambios sin revisión.
+- Distingue en la documentación los requisitos acordados, las propuestas y las
+  decisiones pendientes. No presentes propuestas como requisitos aprobados.
+- No incluyas secretos, credenciales ni datos comerciales sensibles.
