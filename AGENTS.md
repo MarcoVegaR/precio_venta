@@ -32,9 +32,13 @@
 
 ## Git y documentación
 
-- Trabaja en ramas cortas y usa Conventional Commits, por ejemplo
-  `feat: documentar modelo de cálculo` o `chore: configurar CI`.
-- Mantén `main` funcional; no integres cambios sin revisión.
+- El flujo actual es de una sola persona: trabaja directamente en `main` y
+  realiza commits y push a esa rama.
+- Usa Conventional Commits, por ejemplo `feat: agregar cálculo de costos` o
+  `docs: documentar modelo de cálculo`.
+- Ejecuta las verificaciones locales antes de cada push y mantén `main`
+  funcional. Pull requests y ramas de trabajo son opcionales si cambia el
+  modelo de colaboración.
 - Distingue en la documentación los requisitos acordados, las propuestas y las
   decisiones pendientes. No presentes propuestas como requisitos aprobados.
 - No incluyas secretos, credenciales ni datos comerciales sensibles.
