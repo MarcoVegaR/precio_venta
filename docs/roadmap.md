@@ -1,36 +1,47 @@
 # Hoja de ruta propuesta
 
-Esta secuencia es una propuesta de trabajo, no un compromiso de fechas ni una
-especificación funcional. Cada etapa puede ajustarse al revisar la calculadora
-V4 y aclarar el dominio.
+La secuencia organiza el trabajo a partir del contexto del producto. No asigna
+fechas ni sustituye la aprobación de reglas de negocio.
 
-## Preparación del proyecto
+## 1. Preparación del proyecto — completada
 
-**Estado: completada en esta rama.** Identidad inicial, documentación base, convenciones y
-verificaciones automatizadas. No incluye funcionalidad comercial.
+Base Flutter, identidad inicial, documentación, convenciones e integración
+continua. No contiene funcionalidades comerciales.
 
-## Auditoría de la calculadora HTML V4
+## 2. Auditar la calculadora HTML V4 — siguiente etapa
 
-**Siguiente etapa prevista.** Inventariar entradas, salidas, fórmulas visibles,
-supuestos, ejemplos y discrepancias. Separar observaciones de reglas aprobadas;
-no trasladar automáticamente fórmulas a la app.
+Inventariar su interfaz, entradas, salidas, fórmulas, supuestos, tasas,
+ejemplos, casos y limitaciones. Contrastar con el alcance actual. Registrar
+discrepancias y separar lo que hace V4 de lo que se ha acordado para Precio
+Venta. No portar automáticamente fórmulas ni replicar su interfaz.
 
-## Definición del modelo económico, fiscal y matemático
+## 3. Definir y validar el modelo económico, fiscal y matemático
 
-Resolver con el responsable del producto las decisiones pendientes del
-[modelo de cálculo](calculation-model.md), incluyendo casos de prueba y
-validación de resultados. No comenzar el motor definitivo antes de acordar
-estas reglas.
+Resolver las decisiones pendientes del
+[modelo de cálculo](calculation-model.md), incluidos rentabilidad,
+comisiones, diferencial cambiario, deducibilidad, IVA, impuestos, retenciones,
+precisión y ejemplos de comprobación. Los valores tributarios ilustrativos
+requieren validación antes de usarse como configuración normativa.
 
-## Implementación incremental
+## 4. Implementar el motor de cálculo
 
-**Propuesta, pendiente de definición detallada.** Implementar primero las reglas
-aprobadas del motor Dart puro con pruebas unitarias; después integrarlas con la
-interfaz de forma incremental. Acordar persistencia y plataformas solo cuando
-los requisitos de uso lo justifiquen.
+Propuesta: implementar en Dart puro, independiente de Flutter, las reglas
+aprobadas con pruebas unitarias antes de integrarlas a la experiencia visual.
+No anticipar reglas sin definir.
 
-## Verificación y entrega
+## 5. Construir la experiencia funcional
 
-**Propuesta.** Verificar los flujos acordados, resultados reproducibles,
-accesibilidad y requisitos de distribución antes de decidir un proceso de
-publicación.
+Propuesta: comenzar por la calculadora como espacio de trabajo principal y
+añadir progresivamente catálogo, configuración reutilizable e historial según
+el alcance acordado. Mantener la pantalla sencilla para casos básicos y
+permitir consultar detalles en operaciones complejas.
+
+La necesidad de conservar/recuperar estructuras está expresada; el mecanismo de
+persistencia y las plataformas definitivas quedan pendientes y no se seleccionan
+en esta hoja de ruta.
+
+## 6. Verificar resultados y preparar distribución
+
+Propuesta: validar flujos acordados, reproducibilidad de resultados,
+explicabilidad y requisitos de uso/distribución. Definir el proceso de entrega
+cuando se acuerden las plataformas objetivo.

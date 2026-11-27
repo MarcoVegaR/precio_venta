@@ -1,20 +1,25 @@
 # Precio Venta
 
-Precio Venta es una aplicación Flutter en preparación para ayudar a comerciantes,
-empresas y profesionales independientes a determinar cuánto facturar en una
-operación comercial, considerando costos, condiciones cambiarias, gastos,
-comisiones, obligaciones tributarias y rentabilidad neta deseada.
+Precio Venta es una aplicación de uso personal e interno de **Caracoders Pro
+Services**, empresa que realiza operaciones comerciales en Venezuela. Su
+propósito es determinar cuánto debemos facturar por los productos o servicios
+que comercializamos para cubrir sus costos, gastos y obligaciones configuradas,
+y alcanzar la rentabilidad neta deseada.
 
-El repositorio todavía no implementa cálculos comerciales ni reglas tributarias.
-El alcance inicial y los temas por resolver están documentados en:
+No es un producto SaaS, una aplicación para terceros, un ERP ni un sistema
+administrativo. No emite facturas fiscales ni ejecuta pagos. Su unidad de
+trabajo es la **estructura de costos** de una futura factura.
 
-- [Definición del producto](docs/product.md)
-- [Modelo de cálculo](docs/calculation-model.md)
-- [Hoja de ruta propuesta](docs/roadmap.md)
+El proyecto está en preparación: la aplicación aún no implementa el cálculo
+comercial, las funcionalidades del catálogo ni las reglas fiscales. Consulta:
 
-## Requisitos
+- [Contexto y alcance del producto](docs/product.md)
+- [Modelo económico y fiscal por definir](docs/calculation-model.md)
+- [Hoja de ruta](docs/roadmap.md)
 
-- Flutter estable 3.50.1 (Dart incluido con Flutter).
+## Requisitos de desarrollo
+
+- Flutter estable 3.50.1 (incluye Dart).
 
 ## Ejecutar localmente
 
@@ -31,5 +36,5 @@ flutter analyze
 flutter test
 ```
 
-Las mismas verificaciones se ejecutan en GitHub Actions para pull requests
-dirigidos a `main` y para cambios enviados a `main`.
+GitHub Actions ejecuta estos controles en pull requests dirigidos a `main` y
+en pushes a `main`.
